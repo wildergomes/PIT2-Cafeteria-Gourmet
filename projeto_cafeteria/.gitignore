@@ -1,0 +1,13 @@
+# Ignorar ambientes virtuais
+venv/
+.venv/
+
+# Ignorar caches do Python
+__pycache__/
+*.pyc
+
+# Ignorar o cache do Flask/Jinja2
+instance/
+
+# Ignorar arquivos do Windows
+Thumbs.db
